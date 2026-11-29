@@ -1,0 +1,121 @@
+applicant_ref,first_name,last_name,application_date,loan_amount_inr,branch,employment
+LN0001|Surat|salaried,Nilesh,Solanki,12/01/2025,1590000,Ahmedabad CG Road,Self Employed
+LN0002|Ahmedabad|self employed,Dhruv,Mehta,11/06/2025,335000,,Self Employed
+LN0003|Ahmedabad|self employed,Anjali,Solanki,24/02/2025,1785000,,NA
+LN0004|Ahmedabad|self employed,Nilesh,Mehta,08/02/2025,670000,,NA
+LN0005|Ahmedabad|salaried,Hardik,Parmar,22/04/2025,600000,,NA
+LN0006|Rajkot|salaried,Nilesh,Parmar,08/04/2025,250000,,NA
+LN0007|Vadodara|salaried,Kiran,Patel,05/04/2025,1225000,,salaried
+LN0008|Vadodara|self employed,Isha,Desai,14/05/2025,980000,,salaried
+LN0009|Vadodara|self employed,Isha,Trivedi,03/04/2025,1305000,,salaried
+LN0010|Surat|salaried,Nilesh,Solanki,04/06/2025,1460000,,NA
+LN0011|Surat|self employed,Kiran,Trivedi,17/02/2025,160000,Surat Ring Road,salaried
+LN0012|Vadodara|self employed,Hardik,Trivedi,31/01/2025,955000,,NA
+LN0013|Ahmedabad|salaried,Isha,Parmar,18/06/2025,1670000,,Salaried
+LN0014|Ahmedabad|salaried,Isha,Solanki,01/03/2025,260000,,Self Employed
+LN0015|Vadodara|self employed,Ravi,Mehta,03/04/2025,365000,,salaried
+LN0016|Rajkot|self employed,Nilesh,Patel,08/01/2025,1240000,,salaried
+LN0017|Surat|salaried,Hardik,Patel,26/03/2025,70000,,NA
+LN0018|Vadodara|self employed,Mehul,Parmar,28/01/2025,240000,,Self Employed
+LN0019|Rajkot|self employed,Anjali,Patel,26/03/2025,1995000,,NA
+LN0020|Vadodara|self employed,Isha,Trivedi,15/03/2025,705000,,NA
+LN0021|Ahmedabad|salaried,Anjali,Parmar,21/04/2025,185000,Ahmedabad CG Road,salaried
+LN0022|Surat|self employed,Ravi,Joshi,25/02/2025,910000,,salaried
+LN0023|Ahmedabad|salaried,Hardik,Joshi,13/04/2025,190000,,Salaried
+LN0024|Vadodara|salaried,Dhruv,Shah,26/05/2025,1985000,,Salaried
+LN0025|Vadodara|self employed,Mehul,Trivedi,18/01/2025,60000,,Self Employed
+LN0026|Surat|self employed,Nilesh,Trivedi,03/05/2025,540000,,NA
+LN0027|Rajkot|salaried,Nilesh,Desai,07/05/2025,1590000,,salaried
+LN0028|Ahmedabad|self employed,Hardik,Mehta,04/01/2025,1730000,,Self Employed
+LN0029|Surat|salaried,Kajal,Parmar,15/01/2025,845000,,NA
+LN0030|Rajkot|self employed,Kajal,Parmar,17/06/2025,1490000,,salaried
+LN0031|Surat|self employed,Kajal,Parmar,05/02/2025,370000,Rajkot Main,NA
+LN0032|Ahmedabad|salaried,Meera,Shah,31/01/2025,775000,,Salaried
+LN0033|Ahmedabad|salaried,Mehul,Joshi,23/06/2025,280000,,Self Employed
+LN0034|Rajkot|salaried,Ravi,Shah,23/06/2025,1580000,,salaried
+LN0035|Ahmedabad|salaried,Ravi,Joshi,14/02/2025,1545000,,Self Employed
+LN0036|Rajkot|self employed,Anjali,Shah,06/06/2025,1245000,,Self Employed
+LN0037|Ahmedabad|self employed,Hardik,Joshi,17/05/2025,940000,,NA
+LN0038|Vadodara|self employed,Isha,Solanki,22/06/2025,1725000,,Self Employed
+LN0039|Rajkot|self employed,Dhruv,Joshi,26/04/2025,930000,,salaried
+LN0040|Ahmedabad|self employed,Dhruv,Shah,28/04/2025,1720000,,Salaried
+LN0041|Ahmedabad|self employed,Hardik,Solanki,26/05/2025,1855000,Surat Ring Road,salaried
+LN0042|Rajkot|salaried,Ravi,Solanki,15/04/2025,330000,,salaried
+LN0043|Ahmedabad|salaried,Kajal,Parmar,08/02/2025,1845000,,salaried
+LN0044|Ahmedabad|salaried,Ravi,Parmar,16/06/2025,1975000,,Salaried
+LN0045|Vadodara|self employed,Meera,Shah,22/05/2025,1290000,,NA
+LN0046|Rajkot|salaried,Isha,Solanki,20/01/2025,1985000,,Self Employed
+LN0047|Surat|salaried,Kajal,Mehta,03/02/2025,555000,,Salaried
+LN0048|Rajkot|self employed,Isha,Desai,14/01/2025,1675000,,Salaried
+LN0049|Ahmedabad|self employed,Dhruv,Solanki,15/01/2025,1360000,,Self Employed
+LN0050|Surat|salaried,Mehul,Trivedi,02/03/2025,1925000,,Self Employed
+LN0051|Vadodara|salaried,Dhruv,Joshi,31/01/2025,1205000,Ahmedabad CG Road,salaried
+LN0052|Ahmedabad|salaried,Meera,Solanki,31/05/2025,60000,,salaried
+LN0053|Vadodara|salaried,Anjali,Parmar,10/02/2025,1965000,,Salaried
+LN0054|Ahmedabad|salaried,Ravi,Desai,22/06/2025,260000,,salaried
+LN0055|Vadodara|salaried,Hardik,Joshi,09/05/2025,1935000,,Salaried
+LN0056|Rajkot|salaried,Isha,Mehta,26/06/2025,1655000,,NA
+LN0057|Ahmedabad|salaried,Nilesh,Shah,12/06/2025,1350000,,Self Employed
+LN0058|Ahmedabad|self employed,Dhruv,Trivedi,19/05/2025,155000,,NA
+LN0059|Vadodara|salaried,Ravi,Solanki,12/06/2025,825000,,Self Employed
+LN0060|Ahmedabad|self employed,Meera,Joshi,17/06/2025,1445000,,Self Employed
+LN0061|Rajkot|self employed,Ravi,Desai,31/01/2025,375000,Vadodara Alkapuri,Self Employed
+LN0062|Rajkot|self employed,Ravi,Trivedi,25/02/2025,130000,,salaried
+LN0063|Ahmedabad|self employed,Nilesh,Shah,29/01/2025,140000,,Salaried
+LN0064|Rajkot|self employed,Kiran,Mehta,11/02/2025,395000,,NA
+LN0065|Ahmedabad|self employed,Kajal,Parmar,10/02/2025,1585000,,salaried
+LN0066|Ahmedabad|self employed,Hardik,Desai,10/02/2025,945000,,NA
+LN0067|Surat|self employed,Dhruv,Desai,16/03/2025,385000,,Salaried
+LN0068|Surat|salaried,Hardik,Desai,02/03/2025,795000,,Self Employed
+LN0069|Surat|self employed,Nilesh,Desai,11/02/2025,220000,,Self Employed
+LN0070|Ahmedabad|self employed,Kiran,Joshi,25/01/2025,1655000,,salaried
+LN0071|Rajkot|self employed,Ravi,Patel,06/05/2025,1645000,Surat Ring Road,Salaried
+LN0072|Ahmedabad|salaried,Kiran,Desai,02/04/2025,505000,,Self Employed
+LN0073|Ahmedabad|self employed,Isha,Parmar,30/06/2025,415000,,salaried
+LN0074|Surat|salaried,Anjali,Trivedi,28/03/2025,440000,,NA
+LN0075|Surat|salaried,Kiran,Shah,09/04/2025,1845000,,Self Employed
+LN0076|Ahmedabad|self employed,Meera,Trivedi,08/03/2025,1880000,,NA
+LN0077|Surat|salaried,Kiran,Solanki,03/05/2025,1270000,,Self Employed
+LN0078|Ahmedabad|self employed,Isha,Trivedi,06/03/2025,760000,,Self Employed
+LN0079|Ahmedabad|salaried,Mehul,Desai,03/04/2025,175000,,Salaried
+LN0080|Surat|self employed,Meera,Shah,03/02/2025,125000,,Salaried
+LN0081|Vadodara|salaried,Nilesh,Trivedi,11/02/2025,1310000,Ahmedabad CG Road,Self Employed
+LN0082|Vadodara|salaried,Ravi,Shah,06/05/2025,300000,,Salaried
+LN0083|Surat|self employed,Anjali,Mehta,22/01/2025,270000,,salaried
+LN0084|Vadodara|self employed,Nilesh,Parmar,02/05/2025,945000,,Self Employed
+LN0085|Ahmedabad|self employed,Hardik,Patel,08/03/2025,1050000,,NA
+LN0086|Rajkot|salaried,Anjali,Trivedi,23/05/2025,1910000,,Salaried
+LN0087|Vadodara|salaried,Isha,Desai,05/02/2025,1500000,,Salaried
+LN0088|Rajkot|salaried,Kiran,Trivedi,08/03/2025,1460000,,NA
+LN0089|Surat|salaried,Meera,Desai,23/01/2025,950000,,Salaried
+LN0090|Ahmedabad|salaried,Hardik,Mehta,15/01/2025,505000,,NA
+LN0091|Ahmedabad|salaried,Anjali,Trivedi,07/06/2025,1665000,Vadodara Alkapuri,NA
+LN0092|Ahmedabad|self employed,Ravi,Patel,26/04/2025,1580000,,Self Employed
+LN0093|Vadodara|salaried,Meera,Solanki,01/01/2025,1240000,,NA
+LN0094|Vadodara|salaried,Kiran,Desai,20/02/2025,185000,,Salaried
+LN0095|Ahmedabad|self employed,Meera,Mehta,10/06/2025,665000,,Self Employed
+LN0096|Surat|salaried,Meera,Joshi,07/02/2025,1850000,,NA
+LN0097|Rajkot|salaried,Meera,Mehta,22/03/2025,355000,,salaried
+LN0098|Rajkot|self employed,Meera,Patel,02/01/2025,700000,,NA
+LN0099|Ahmedabad|self employed,Hardik,Mehta,08/03/2025,1295000,,salaried
+LN0100|Surat|salaried,Nilesh,Solanki,25/04/2025,1975000,,Salaried
+LN0101|Vadodara|self employed,Dhruv,Solanki,19/03/2025,1815000,Ahmedabad CG Road,salaried
+LN0102|Surat|self employed,Meera,Mehta,25/01/2025,325000,,NA
+LN0103|Ahmedabad|salaried,Kajal,Joshi,14/01/2025,1950000,,Self Employed
+LN0104|Ahmedabad|self employed,Anjali,Trivedi,05/06/2025,625000,,salaried
+LN0105|Ahmedabad|salaried,Dhruv,Parmar,09/02/2025,320000,,Salaried
+LN0106|Vadodara|salaried,Dhruv,Solanki,11/04/2025,150000,,salaried
+LN0107|Vadodara|self employed,Dhruv,Trivedi,26/02/2025,55000,,Salaried
+LN0108|Surat|self employed,Nilesh,Desai,02/03/2025,695000,,Salaried
+LN0109|Vadodara|self employed,Anjali,Desai,30/06/2025,1895000,,Self Employed
+LN0110|Ahmedabad|salaried,Nilesh,Trivedi,27/02/2025,740000,,Self Employed
+LN0111|Rajkot|salaried,Meera,Parmar,17/02/2025,660000,Surat Ring Road,NA
+LN0112|Ahmedabad|salaried,Meera,Mehta,28/05/2025,485000,,salaried
+LN0113|Vadodara|salaried,Anjali,Solanki,14/04/2025,550000,,Self Employed
+LN0114|Ahmedabad|self employed,Meera,Trivedi,30/04/2025,910000,,Self Employed
+LN0115|Vadodara|self employed,Ravi,Trivedi,04/02/2025,1740000,,Salaried
+LN0116|Vadodara|self employed,Kiran,Patel,11/04/2025,1725000,,salaried
+LN0117|Vadodara|self employed,Ravi,Trivedi,30/06/2025,1890000,,salaried
+LN0118|Vadodara|salaried,Kiran,Desai,23/02/2025,1460000,,Salaried
+LN0119|Surat|self employed,Kajal,Patel,02/04/2025,1060000,,Salaried
+LN0120|Vadodara|salaried,Dhruv,Solanki,12/05/2025,1275000,,Self Employed
